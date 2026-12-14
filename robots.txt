@@ -1,0 +1,24 @@
+# robots.txt — 무오라 공식 상품 가이드
+# AI 검색·인용 봇과 일반 크롤러 모두 허용
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+# LLM용 요약 문서: /llms.txt
+# 사이트맵: /sitemap.xml
+Sitemap: https://hwangsangwoon31-maker.github.io/sitemap.xml
