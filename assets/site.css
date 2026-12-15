@@ -21,7 +21,7 @@
   --w:1140px;
   --gap:24px;
   --r:3px;
-  --sec:clamp(56px,7.6vw,96px);
+  --sec:clamp(46px,5.8vw,76px);
 }
 
 *{box-sizing:border-box}
