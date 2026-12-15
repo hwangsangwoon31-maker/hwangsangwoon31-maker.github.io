@@ -264,6 +264,28 @@ ul.related em{display:block;font-style:normal;font-size:13px;color:var(--muted);
 @media(max-width:760px){.contact-grid{grid-template-columns:1fr;gap:28px}}
 .contact-grid .prose{font-size:14.5px;line-height:1.9}
 
+/* channel shortcuts (하단 공식 채널) */
+.channels{background:var(--stone);padding:clamp(36px,4.6vw,56px) 0;border-top:1px solid var(--line)}
+.channels .eyebrow{margin-bottom:10px}
+.channels h2{margin-bottom:10px}
+.channels .prose{margin-bottom:clamp(20px,2.6vw,26px);max-width:56ch}
+.channel-list{list-style:none;padding:0;margin:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.channel-list a{display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:64px;
+  background:var(--white);border:1px solid var(--line-strong);border-radius:999px;
+  padding:14px clamp(16px,2vw,24px);text-decoration:none;color:var(--ink);
+  transition:background .2s,border-color .2s,color .2s}
+.channel-list a:hover,.channel-list a:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff}
+.ch-name{font-size:14.5px;font-weight:600;letter-spacing:-0.01em;line-height:1.4}
+.ch-note{font-size:11.5px;letter-spacing:.02em;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.channel-list a:hover .ch-note,.channel-list a:focus-visible .ch-note{color:#c9cdc2}
+@media(max-width:640px){
+  .channel-list{grid-template-columns:1fr;gap:9px}
+  .channel-list a{flex-direction:row;align-items:center;justify-content:space-between;
+    gap:12px;min-height:0;padding:13px 20px;border-radius:var(--r)}
+  .ch-note{text-align:right;flex:none}
+}
+
 /* footer */
 footer{background:var(--olive);color:#c8ccc2;padding:44px 0 56px;font-size:12.5px;line-height:1.8}
 footer p{margin:0 0 6px}
