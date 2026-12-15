@@ -69,6 +69,7 @@ h1{font-family:var(--serif);font-size:clamp(32px,4.8vw,52px);line-height:1.28;
 h2{font-family:var(--serif);font-size:clamp(21px,2.6vw,28px);line-height:1.42;
   font-weight:500;letter-spacing:-0.03em;margin:0 0 18px;text-wrap:balance}
 h3{font-size:15.5px;font-weight:600;line-height:1.5;margin:0 0 6px;letter-spacing:-0.01em}
+.nw{white-space:nowrap}
 .eyebrow{font-size:10.5px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;
   font-weight:600;margin:0 0 8px;line-height:1.5}
 h2 .eyebrow{display:block;margin-bottom:10px}
