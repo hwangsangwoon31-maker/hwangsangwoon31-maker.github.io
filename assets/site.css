@@ -34,7 +34,7 @@ body{
 }
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-p{margin:0 0 12px}
+p{margin:0 0 12px;text-wrap:pretty}
 p:last-child{margin-bottom:0}
 
 .wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(20px,4vw,32px)}
@@ -65,9 +65,9 @@ p:last-child{margin-bottom:0}
 
 /* ── type ─────────────────────────────────────── */
 h1{font-family:var(--serif);font-size:clamp(32px,4.8vw,52px);line-height:1.28;
-  font-weight:500;letter-spacing:-0.035em;margin:16px 0 18px}
+  font-weight:500;letter-spacing:-0.035em;margin:16px 0 18px;text-wrap:balance}
 h2{font-family:var(--serif);font-size:clamp(21px,2.6vw,28px);line-height:1.42;
-  font-weight:500;letter-spacing:-0.03em;margin:0 0 18px}
+  font-weight:500;letter-spacing:-0.03em;margin:0 0 18px;text-wrap:balance}
 h3{font-size:15.5px;font-weight:600;line-height:1.5;margin:0 0 6px;letter-spacing:-0.01em}
 .eyebrow{font-size:10.5px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;
   font-weight:600;margin:0 0 8px;line-height:1.5}
@@ -157,7 +157,7 @@ h2 + .lead{margin-top:-4px}
 .feature a:hover img{transform:scale(1.03)}
 .feature-body{padding:22px 22px 24px}
 .feature .cat{font-size:10.5px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin:0 0 8px}
-.feature h3{font-family:var(--serif);font-size:19px;letter-spacing:-0.02em;margin:0 0 10px}
+.feature h3{font-family:var(--serif);font-size:19px;letter-spacing:-0.02em;margin:0 0 10px;text-wrap:balance}
 .feature p{font-size:13.8px;line-height:1.8;color:var(--muted);margin:0 0 14px}
 .feature .mini{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line)}
 .feature .mini li{font-size:13px;color:var(--ink-2);line-height:1.7;display:flex;
